@@ -14,7 +14,7 @@
     "@iconify/vue": "^5.0.6",
     "@storyblok/design-system": "^3.25.1",
     "@storyblok/field-plugin": "^1.7.2",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "vue": "^3.5.48"
   },
   "devDependencies": {
